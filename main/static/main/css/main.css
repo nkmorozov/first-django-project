@@ -1,0 +1,97 @@
+body {
+    background: #2c2c2c;
+}
+
+
+
+aside {
+    float: left;
+    background: #181818;
+    width: 22%;
+    padding: 2.5%;
+    height: 100vh;
+    color: #fff;
+    border-right: 5px solid #4d4d4d;
+}
+
+aside img {
+    width: 80px;
+    float: left;
+    filter: invert(37%) sepia(90%) saturate(1000%) hue-rotate(320deg) brightness(95%) contrast(105%);
+}
+
+
+
+aside .logo {
+    font-size: 40px;
+    margin-left: 10px;
+    font-weight: bold;
+    position: relative;
+    top: 10px;
+}
+
+aside h3 {
+    margin-top: 50px;
+    font-size: 28px;
+}
+
+aside ul {
+    list-style: none;
+    padding: 0; /* чтобы убрать отступы по умолчанию */
+    margin: 20px 0 0 0; /* отступ сверху */
+}
+
+aside ul li {
+    display: block; /* каждый элемент блочный */
+    margin-top: 20px; /* если хочешь отступ между элементами */
+}
+
+aside ul li a {
+    color: #fff; /* перекрашиваем текст ссылок */
+    text-decoration: none; /* убираем подчеркивание */
+}
+
+aside ul li:hover, aside ul a:hover {
+    color: #eb5959;
+}
+
+/*
+main .features {
+    color: #fff;
+    margin-top: 100px auto;
+    text-align: center;
+    width: 75%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}*/
+
+/*
+main {
+    margin-left: 22%;
+    padding-top: 150px;
+    color: #fff;
+}
+*/
+
+main .features {
+    text-align: center;
+    width: 75%;
+    margin: 0 auto; /* по горизонтали центр */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+main .features h1 {font-size: 50px;}
+main .features p {max-width: 400px; margin: 20px auto}
+
+
+.alert-warning {
+    float: left;
+    clear: both;
+    width: 400px;
+    margin: 20px 34%;
+    text-align: left;
+}
